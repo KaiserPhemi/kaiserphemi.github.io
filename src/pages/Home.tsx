@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight, Github, Linkedin } from "lucide-react";
+import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import Container from "../components/Container";
 import SectionHeading from "../components/SectionHeading";
@@ -12,7 +12,7 @@ export default function Home() {
     <>
       <SEO
         title="Backend Software Engineer"
-        description="Hanzo Phemi is a backend software engineer building scalable, reliable systems."
+        description="OluwaPhemi is a backend software engineer building scalable, reliable systems."
       />
       <Container>
         <section className="hero">

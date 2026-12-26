@@ -8,7 +8,7 @@ export default function Projects() {
     <Container>
       <SEO
         title="Selected work"
-        description="Engineering projects and case studies by Hanzo Phemi."
+        description="Engineering projects and case studies by OluwaPhemi."
       />
       <div className="page-hero">
         <p className="eyebrow">SELECTED WORK / 02</p>

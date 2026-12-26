@@ -1,10 +1,18 @@
+// react library imports
 import { Link, useParams } from "react-router-dom";
+
+// third-party libraries imports
 import { ArrowLeft } from "lucide-react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+
+// container(s)
 import Container from "../components/Container";
 import SEO from "../components/SEO";
+
 import { posts } from "../lib/posts";
+
+
 export default function BlogPost() {
   const { slug } = useParams();
   const post = posts.find((p) => p.slug === slug);

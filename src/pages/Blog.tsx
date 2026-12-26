@@ -9,7 +9,7 @@ export default function Blog() {
     <Container>
       <SEO
         title="Writing"
-        description="Notes on backend engineering, systems design and software craftsmanship by Hanzo Phemi."
+        description="Notes on backend engineering, systems design and software craftsmanship by OluwaPhemi."
       />
       <div className="page-hero">
         <p className="eyebrow">WRITING / 04</p>
