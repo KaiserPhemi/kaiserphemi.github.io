@@ -17,8 +17,8 @@ export default function SiteLayout() {
       <header className="site-header">
         <Container className="header-inner">
           <Link to="/" className="wordmark" onClick={() => setOpen(false)}>
-            <span className="wordmark-mark">H.</span>
-            <span>HANZO PHEMI</span>
+            <span className="wordmark-mark">O.</span>
+            <span>OluwaPhemi</span>
           </Link>
           <button
             className="menu-toggle"

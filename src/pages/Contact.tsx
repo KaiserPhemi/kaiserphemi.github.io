@@ -7,7 +7,7 @@ export default function Contact() {
     <Container>
       <SEO
         title="Contact"
-        description="Contact Hanzo Phemi about backend engineering and software opportunities."
+        description="Contact OluwaPhemi about backend engineering and software opportunities."
       />
       <div className="contact-page">
         <p className="eyebrow">CONTACT / 05</p>

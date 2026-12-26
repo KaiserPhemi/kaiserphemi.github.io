@@ -12,7 +12,7 @@ export default function Home() {
     <>
       <SEO
         title="Backend Software Engineer"
-        description="Hanzo Phemi is a backend software engineer building scalable, reliable systems."
+        description="OluwaPhemi is a backend software engineer building scalable, reliable systems."
       />
       <Container>
         <section className="hero">

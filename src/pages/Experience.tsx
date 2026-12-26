@@ -7,7 +7,7 @@ export default function Experience() {
     <Container>
       <SEO
         title="Experience"
-        description="Professional experience and engineering background of Hanzo Phemi."
+        description="Professional experience and engineering background of OluwaPhemi."
       />
       <div className="page-hero">
         <p className="eyebrow">EXPERIENCE / 03</p>
