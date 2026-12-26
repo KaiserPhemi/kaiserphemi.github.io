@@ -1,0 +1,9 @@
+import type { Project } from '../types/content';
+
+// Replace these illustrative case studies with work you can publicly discuss.
+// Never publish confidential code, customer data, or proprietary company details.
+export const projects: Project[] = [
+  { number: '01', title: 'Payment & wallet infrastructure', category: 'FINTECH / BACKEND', summary: 'Reliable transaction flows for products where correctness matters.', description: 'A case-study placeholder for a payment or wallet system. Explain the business problem, your precise contribution, transaction lifecycle, idempotency strategy, reconciliation, failure handling and operational lessons. Remove anything that reveals confidential company implementation details.', stack: ['TypeScript', 'Node.js', 'PostgreSQL', 'Redis'], slug: 'payment-wallet-infrastructure', featured: true, status: 'CASE STUDY' },
+  { number: '02', title: 'Data-intensive reporting service', category: 'DATA / PERFORMANCE', summary: 'Turning expensive reporting workloads into predictable background jobs.', description: 'A case-study placeholder for a reporting system. Discuss query patterns, indexing, pagination or batching, asynchronous generation, memory limits and trade-offs. Add measured before-and-after results only when you can substantiate them.', stack: ['Go', 'PostgreSQL', 'MySQL', 'Linux'], slug: 'reporting-service', featured: true, status: 'CASE STUDY' },
+  { number: '03', title: 'Production API platform', category: 'PLATFORM / INFRASTRUCTURE', summary: 'Operating backend services with an emphasis on reliability and maintainability.', description: 'Describe a sanitized platform engineering example: service boundaries, API design, caching, deployment automation, monitoring, incident response and the engineering decisions you owned.', stack: ['Node.js', 'Express', 'Redis', 'GitHub Actions'], slug: 'production-api-platform', featured: true, status: 'CASE STUDY' },
+];
