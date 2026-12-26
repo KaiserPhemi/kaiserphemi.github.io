@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight, Github, Linkedin } from "lucide-react";
+import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import Container from "../components/Container";
 import SectionHeading from "../components/SectionHeading";

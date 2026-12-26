@@ -1,4 +1,4 @@
-import { ArrowUpRight, Github, Linkedin, Mail } from "lucide-react";
+import { ArrowUpRight, Mail } from "lucide-react";
 import Container from "../components/Container";
 import SEO from "../components/SEO";
 import { site } from "../data/site";
@@ -26,10 +26,10 @@ export default function Contact() {
         </a>
         <div className="contact-links">
           <a href={site.github} target="_blank" rel="noreferrer">
-            <Github size={18} /> GitHub <ArrowUpRight size={14} />
+            {/* <Github size={18} /> GitHub <ArrowUpRight size={14} /> */}
           </a>
           <a href={site.linkedin} target="_blank" rel="noreferrer">
-            <Linkedin size={18} /> LinkedIn <ArrowUpRight size={14} />
+            {/* <Linkedin size={18} /> LinkedIn <ArrowUpRight size={14} /> */}
           </a>
           <a href={`mailto:${site.email}`}>
             <Mail size={18} /> Email <ArrowUpRight size={14} />

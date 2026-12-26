@@ -7,7 +7,7 @@ export default function About() {
     <Container>
       <SEO
         title="About"
-        description="About Hanzo Phemi, backend software engineer."
+        description="About OluwaPhemi, backend software engineer."
       />
       <div className="page-hero">
         <p className="eyebrow">ABOUT / 01</p>
